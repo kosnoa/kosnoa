@@ -2,7 +2,7 @@
 
 ### Who Am I
 
-<img align='right' src="http://mazassumnida.wtf/api/v2/generate_badge?boj=kosnoa">
+<img align='right' src="http://mazassumnida.wtf/api/v2/generate_badge?boj=dareharu">
 
 - 🌱 I’m currently learning `Algorithm`
 
