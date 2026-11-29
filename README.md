@@ -29,7 +29,7 @@ I'm a high school mathematics and science teacher. Outside the classroom, I buil
 - [Codeforces](https://codeforces.com/profile/kosnoa)
 - [AtCoder](https://atcoder.jp/users/kosnoa)
 
-[![solved.ac badge for kosnoa](https://mazassumnida.wtf/api/v2/generate_badge?boj=kosnoa)](https://solved.ac/profile/kosnoa)
+[![solved.ac badge for kosnoa](https://mazassumnida.wtf/api/v2/generate_badge?boj=dareharu)](https://solved.ac/profile/kosnoa)
 
 ## Links
 
