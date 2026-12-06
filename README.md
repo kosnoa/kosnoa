@@ -14,7 +14,6 @@ I'm a high school mathematics and science teacher. Outside the classroom, I buil
 - **[JP Concert](https://jpconcert.vercel.app/)** — A Korean-language guide to attending concerts in Japan, covering phone verification, ticketing apps, and venue entry.
 - **[Personal Website](https://kosnoa.github.io/about/)** — A bilingual Korean–English profile and résumé site built with Jekyll. [Source](https://github.com/kosnoa/kosnoa.github.io)
 - **[Algorithm Study](https://github.com/kosnoa/Algorithm-Study)** — C++ solutions organized by study week and programming contest.
-- **[Python Code Tutor](https://github.com/kosnoa/Python_Code_Tutor)** — A web app that gives Python learners hints and structured feedback on their code.
 
 ## Technologies & Tools
 
