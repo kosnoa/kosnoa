@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Seungwoo Ko · kosnoa</title>
+  <desc id="desc">An emerald profile banner with a graph connecting teaching, algorithms and web apps.</desc>
+  <defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0a201b"/><stop offset="1" stop-color="#12382e"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#4b9a7a" stroke-opacity=".18"/></pattern></defs>
+  <rect width="960" height="230" rx="24" fill="url(#bg)"/><rect width="960" height="230" rx="24" fill="url(#grid)"/>
+  <path d="M42 52H138" stroke="#55e4a1" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="42" y="83" fill="#83f3be" font-size="19" font-weight="700" letter-spacing="3">@KOSNOA</text><text x="39" y="147" fill="#f0fff8" font-size="64" font-weight="750">Seungwoo Ko</text><text x="42" y="190" fill="#c4ead8" font-size="24">Teaching · Algorithms · Web apps</text></g>
+  <g fill="none" stroke="#62e6aa" stroke-width="2"><path d="M690 116L757 61 822 106 895 65M690 116l67 55 65-65 68 63M757 61v110M895 65l-5 104" opacity=".7"/><circle cx="822" cy="106" r="27" opacity=".35"/><circle cx="822" cy="106" r="16" opacity=".65"/></g>
+  <g fill="#83f3be"><circle cx="690" cy="116" r="6"/><circle cx="757" cy="61" r="5"/><circle cx="757" cy="171" r="5"/><circle cx="822" cy="106" r="8"/><circle cx="895" cy="65" r="5"/><circle cx="890" cy="169" r="5"/></g>
+</svg>
