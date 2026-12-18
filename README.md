@@ -1,15 +1,17 @@
-# Seungwoo Ko (kosnoa)
+<p align="center"><img src="./assets/kosnoa-profile-banner.svg" alt="Seungwoo Ko (@kosnoa) — Teaching, Algorithms, Web apps" width="960"></p>
 
-I teach AP Calculus AB and AP Physics 1 at a high school. I solve algorithm problems in C++ and build web apps for teachers and concertgoers.
+> I teach AP Calculus AB and AP Physics 1 at a high school. I solve algorithm problems in C++ and build web apps for teachers and concertgoers.
 
 [Portfolio](https://kosnoa.github.io/about/) · [Résumé](https://kosnoa.github.io/resume/) · [C++ solutions](https://github.com/kosnoa/Baekjoon)
 
 ## Selected Projects
 
-- **[Exam Check](https://exam-check.onrender.com/)** helps teachers catch missing figures, scoring errors, and gaps in answer keys before printing. These checks run without AI. Teachers can opt into a separate AI review. *Access is limited to approved accounts.*
-- **[Encore](https://encore.kosnoa.workers.dev/)** turns concert records into a personal map and a year in review. It reads festival posters in the browser and groups artists by day without uploading the original image.
-- **[DARE?](https://dare-jpop.vercel.app/)** gives players five guesses to identify a Japanese artist. One clue counts trips to Korea, so several shows on the same trip count as one visit.
-- **[Japan Concert Guide](https://jpconcert.vercel.app/)** helps Korean fans navigate phone verification, ticketing apps, and venue entry in Japan. Fans can search by service name in Korean, Japanese, or English.
+| # | Project | What it does |
+| :-- | :-- | :-- |
+| 01 | **[Exam Check](https://exam-check.onrender.com/)** | Helps teachers catch missing figures, scoring errors, and gaps in answer keys before printing. These checks run without AI. Teachers can opt into a separate AI review. *Access is limited to approved accounts.* |
+| 02 | **[Encore](https://encore.kosnoa.workers.dev/)** | Turns concert records into a personal map and a year in review. It reads festival posters in the browser and groups artists by day without uploading the original image. |
+| 03 | **[DARE?](https://dare-jpop.vercel.app/)** | Gives players five guesses to identify a Japanese artist. One clue counts trips to Korea, so several shows on the same trip count as one visit. |
+| 04 | **[Japan Concert Guide](https://jpconcert.vercel.app/)** | Helps Korean fans navigate phone verification, ticketing apps, and venue entry in Japan. Fans can search by service name in Korean, Japanese, or English. |
 
 I planned all four apps, reviewed the code, debugged issues, and tested edge cases. OpenAI Codex handled code generation and deployment. I used Antigravity for additional QA.
 
