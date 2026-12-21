@@ -1,17 +1,27 @@
 <p align="center"><img src="./assets/kosnoa-profile-banner.svg" alt="Seungwoo Ko (@kosnoa) — Teaching, Algorithms, Web apps" width="960"></p>
 
-> I teach AP Calculus AB and AP Physics 1 at a high school. I solve algorithm problems in C++ and build web apps for teachers and concertgoers.
+> I’m working on **DARE?** and **Encore**, two projects inspired by Japanese music and live shows. I teach AP Calculus AB and AP Physics 1, and I solve algorithm problems in C++.
 
-[Portfolio](https://kosnoa.github.io/about/) · [Résumé](https://kosnoa.github.io/resume/) · [C++ solutions](https://github.com/kosnoa/Baekjoon)
+[Portfolio](https://kosnoa.com/) · [Developer résumé](https://kosnoa.com/resume/developer/) · [C++ solutions](https://github.com/kosnoa/Baekjoon)
 
-## Selected Projects
+## Featured Projects
 
-| # | Project | What it does |
-| :-- | :-- | :-- |
-| 01 | **[Exam Check](https://exam-check.onrender.com/)** | Helps teachers catch missing figures, scoring errors, and gaps in answer keys before printing. These checks run without AI. Teachers can opt into a separate AI review. *Access is limited to approved accounts.* |
-| 02 | **[Encore](https://encore.kosnoa.workers.dev/)** | Turns concert records into a personal map and a year in review. It reads festival posters in the browser and groups artists by day without uploading the original image. |
-| 03 | **[DARE?](https://dare-jpop.vercel.app/)** | Gives players five guesses to identify a Japanese artist. One clue counts trips to Korea, so several shows on the same trip count as one visit. |
-| 04 | **[Japan Concert Guide](https://jpconcert.vercel.app/)** | Helps Korean fans navigate phone verification, ticketing apps, and venue entry in Japan. Fans can search by service name in Korean, Japanese, or English. |
+### [DARE?](https://dare-jpop.vercel.app/) · J-pop guessing game
+
+You get five guesses to name a Japanese artist who’s performed in Korea. Each guess gives you clues about the size of the group and how many times they’ve visited.
+
+[How hints narrow the list](https://kosnoa.com/%EA%B0%9C%EB%B0%9C/2026/12/18/dare-jpop/) (in Korean)
+
+### [Encore](https://encore.kosnoa.workers.dev/) · Personal concert map
+
+I built Encore to see how often I’d been to each venue. It reads festival posters in my browser so I can log the acts I saw each day without uploading the image.
+
+[How I count festival visits](https://kosnoa.com/%EA%B0%9C%EB%B0%9C/2026/12/18/encore/) (in Korean)
+
+## Other Projects
+
+- **[Exam Check](https://exam-check.onrender.com/)** flags scoring errors, missing figures, and gaps in answer keys before teachers print an exam. *Approved accounts only.*
+- **[Japan Concert Guide](https://jpconcert.vercel.app/)** explains phone verification, payment, and ticket pickup for Korean fans going to shows in Japan.
 
 I planned all four apps, reviewed the code, debugged issues, and tested edge cases. OpenAI Codex handled code generation and deployment. I used Antigravity for additional QA.
 
@@ -31,7 +41,7 @@ I've solved **598 problems** on [Baekjoon](https://www.acmicpc.net/user/kosnoa) 
 - **Programming** — C++ for algorithms and data structures, Python for teaching
 - **Web projects** — TypeScript, React, Next.js, Node.js, FastAPI, Rust, and WebAssembly
 - **Data & deployment** — PostgreSQL (Neon), SQLite, Cloudflare D1, Cloudflare Workers, Render, and Vercel
-- **[Personal website](https://github.com/kosnoa/kosnoa.github.io)** — A bilingual Korean–English portfolio built with Jekyll and hosted on GitHub Pages
+- **[Personal website](https://github.com/kosnoa/kosnoa.github.io)** — A Jekyll site on GitHub Pages where I write about my projects and C++ solutions
 
 ## Background
 
